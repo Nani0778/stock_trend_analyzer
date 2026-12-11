@@ -25,7 +25,7 @@ Python, Pandas, NumPy, Matplotlib, Scikit-learn, Streamlit.
    ```
 
 ## Input format
-CSV columns must be named `Date` and `Close`. See `data/sample_stock_prices.csv`.
+CSV Format
 
 ## Important note
 The included data is generated sample data, not live market data. The model is an educational demonstration, not a reliable trading system or investment recommendation.
