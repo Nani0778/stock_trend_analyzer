@@ -1,6 +1,6 @@
-# Stock Trend Analyzer and Predictor
+# Stock Trend Analyzer and Predictor(Education purpose)
 
-A beginner-friendly Python project that explores historical stock closing prices and demonstrates a basic machine-learning classification workflow.
+A beginner-friendly Python project that explores historical stock closing prices and demonstrates a basic machine-learning classification workflow useful for one who is planing to start practice in stock market.
 
 ## Features
 - Reads a CSV containing `Date` and `Close` columns.
@@ -28,7 +28,7 @@ Python, Pandas, NumPy, Matplotlib, Scikit-learn, Streamlit.
 CSV columns must be named `Date` and `Close`. See `data/sample_stock_prices.csv`.
 
 ## Important note
-The included data is generated sample data, not live market data. The model is an educational demonstration, not a reliable trading system or investment recommendation. Test the application and understand the code before presenting it as your work.
+The included data is generated sample data, not live market data. The model is an educational demonstration, not a reliable trading system or investment recommendation.
 
 
 ## Optional MySQL storage
@@ -38,4 +38,3 @@ The project includes `database.py` and `stock_schema.sql` for storing uploaded p
 3. Set the environment variables `DB_HOST`, `DB_USER`, `DB_PASSWORD`, and `DB_NAME`.
 4. From your own Python code, call `save_prices_to_mysql(dataframe)` after preparing a DataFrame with `Date` and `Close` columns.
 
-Keep database passwords out of GitHub. The optional database function should be tested with your own MySQL server before you describe it as working.
